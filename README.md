@@ -2,7 +2,7 @@ Challenge Amigo Secreto
 
 Este proyecto forma parte de mi formación en ONE - Oracle Next Education en conjunto con Alura Latam. A continuación te cuento algunos detalles del mismo:
        	 - Es una sencilla aplicación o página web en la que podés ingresar el listado de amigos, uno a uno y obtener tu amigo secreto.
-	 - También he añadido un botón de reiniciar el sorteo por si te olvidaste de agragar amigos o bien querés realizarlo de nuevo.
+	 - También he añadido un botón de reiniciar el sorteo por si te olvidaste de agregar amigos o bien querés realizarlo de nuevo.
        	 - Para llevar a cabo este proyecto utilicé: HTML, CSS y Javascript, permitiéndome así integrar los conocimientos adquiridos en esta primer etapa de preparación.
 
 
